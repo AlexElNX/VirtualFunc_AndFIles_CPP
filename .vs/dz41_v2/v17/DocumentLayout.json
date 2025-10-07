@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz41_v2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2860FBF3-B21B-4E0E-8A88-9C4CDD62B3AA}|dz41_v2\\dz41_v2.vcxproj|D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz41_v2\\dz41_v2\\dz41_v2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2860FBF3-B21B-4E0E-8A88-9C4CDD62B3AA}|dz41_v2\\dz41_v2.vcxproj|solutionrelative:dz41_v2\\dz41_v2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dz41_v2.cpp",
+              "DocumentMoniker": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz41_v2\\dz41_v2\\dz41_v2.cpp",
+              "RelativeDocumentMoniker": "dz41_v2\\dz41_v2.cpp",
+              "ToolTip": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz41_v2\\dz41_v2\\dz41_v2.cpp",
+              "RelativeToolTip": "dz41_v2\\dz41_v2.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAE8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-07T03:23:24.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
